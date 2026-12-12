@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Theresa Beauty Parlour — luxury braiding and beauty in Pretoria Central." />
+  <meta name="theme-color" content="#17191a" />
+  <title>Theresa Beauty Parlour | Luxury Hair & Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">First-time clients are invited to discover their next signature style <span>—</span> <a href="#booking">Book a consultation</a></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Theresa Beauty Parlour home">
+      <span class="brand-mark">TB</span>
+      <span class="brand-name">Theresa Beauty <em>Parlour</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#booking">Book Now</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#booking">Book an appointment <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">The signature of distinction</p>
+        <h1 id="hero-title">Beauty begins<br /><i>with the perfect style.</i></h1>
+        <p class="hero-copy">Experience beauty, elegance and exceptional hairstyling in the heart of Pretoria Central.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#booking">Book an appointment <span>↗</span></a><a class="button button-ghost" href="#services">Explore our services <span>↓</span></a></div>
+      </div>
+      <div class="hero-note"><span class="scroll-line"></span><span>Scroll to explore</span></div>
+      <div class="hero-location">Pretoria Central<br /><span>South Africa</span></div>
+    </section>
+
+    <section class="highlight-strip" aria-label="Service highlights"><div class="section-kicker">Service highlights</div><div class="highlight-list" id="highlight-list"></div><a class="strip-link" href="#services">View all services <span>↗</span></a></section>
+
+    <section class="expression-section section-cream" aria-labelledby="expression-title">
+      <div class="marquee" aria-hidden="true"><span>STYLE BY EXPRESSION · STYLE BY EXPRESSION · STYLE BY EXPRESSION · </span></div>
+      <div class="section-intro centered"><p class="eyebrow">The art of the appointment</p><h2 id="expression-title">Style is how you<br /><i>choose to be seen.</i></h2><p>From a clean everyday finish to a statement braid, every appointment is a chance to feel more like yourself.</p></div>
+      <div class="expression-grid"><article><div class="expression-image expression-one"></div><h3>Power</h3><p>Defined, precise, and made to last.</p></article><article><div class="expression-image expression-two"></div><h3>Elegance</h3><p>Quiet confidence in every detail.</p></article><article><div class="expression-image expression-three"></div><h3>Rhythm</h3><p>Texture, movement, and your own pace.</p></article><article><div class="expression-image expression-four"></div><h3>Form</h3><p>Artistry shaped around you.</p></article></div>
+    </section>
+
+    <section class="about-section section-cream" id="about" aria-labelledby="about-title">
+      <div class="about-visual"><div class="about-image"></div><div class="about-stamp">T<br /><span>BP</span></div></div>
+      <div class="about-copy"><p class="eyebrow">About Theresa Beauty Parlour</p><h2 id="about-title">A beautiful style<br /><i>tells your story.</i></h2><p class="lead">At Theresa Beauty Parlour, we believe that every hairstyle tells a story. Our passion is helping you express your beauty, confidence and individuality through beautiful hairstyling.</p><p>Our Pretoria Central studio is a considered space for thoughtful consultations, careful technique and the small details that turn a hairstyle into a signature.</p><a class="text-link" href="#booking">Begin your appointment <span>↗</span></a></div>
+    </section>
+
+    <section class="services-section" id="services" aria-labelledby="services-title"><div class="section-intro centered"><p class="eyebrow light">Curated collections</p><h2 id="services-title">Defining <i>artistry</i></h2><p>Explore styles created to complement your features, your routine, and the way you want to feel.</p></div><div class="service-grid" id="service-grid"></div></section>
+
+    <section class="gallery-section section-cream" id="gallery" aria-labelledby="gallery-title"><div class="section-heading-row"><div><p class="eyebrow">The gallery</p><h2 id="gallery-title">Moments of <i>beauty</i></h2></div><p>Save a reference, bring your vision, and let’s make it yours.</p></div><div class="gallery-grid" id="gallery-grid"></div></section>
+
+    <section class="booking-section" id="booking" aria-labelledby="booking-title"><div class="booking-intro"><p class="eyebrow light">Your next signature style</p><h2 id="booking-title">Make room for<br /><i>something beautiful.</i></h2><p>Send us your preferred details and we’ll respond on WhatsApp to confirm availability. A booking request is not a confirmed appointment until the salon replies.</p><div class="booking-detail"><span>WhatsApp bookings</span><a href="https://wa.me/27747283159" target="_blank" rel="noopener">074 728 3159 ↗</a></div></div><form class="booking-form" id="booking-form"><div class="form-row"><label>Full name<input name="fullName" type="text" placeholder="Your name" required /></label><label>Phone number<input name="phone" type="tel" placeholder="Your number" required /></label></div><div class="form-row"><label>Email <span>(optional)</span><input name="email" type="email" placeholder="you@example.com" /></label><label>Preferred service<select name="service" id="service-select" required><option value="">Choose a service</option></select></label></div><div class="form-row"><label>Preferred date<input name="date" type="date" required /></label><label>Preferred time<input name="time" type="time" required /></label></div><label>Additional notes <span>(optional)</span><textarea name="notes" rows="4" placeholder="Tell us anything we should know..."></textarea></label><button class="button button-gold button-full" type="submit">Submit booking request <span>↗</span></button><p class="form-note">Your request will open WhatsApp with the details above. Availability is confirmed by the salon.</p></form></section>
+
+    <section class="contact-section section-cream" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Find your way to us</p><h2 id="contact-title">Come as you are.<br /><i>Leave feeling radiant.</i></h2><p class="contact-copy">Theresa Beauty Parlour is located in Pretoria Central, ready for your next transformation.</p><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=295+Vermeulen+Street%2C+Pretoria+Central%2C+Pretoria%2C+0002" target="_blank" rel="noopener">Get directions <span>↗</span></a></div><div class="contact-details"><div class="contact-item"><span>Visit</span><address>295 Vermeulen Street<br />Pretoria Central, Pretoria<br />0002, South Africa</address></div><div class="contact-item"><span>Call / WhatsApp</span><a href="tel:+27747283159">074 728 3159</a></div><div class="contact-item"><span>Hours</span><p>Monday – Sunday<br />07:00 – 18:00</p><small>Public holiday hours may differ.</small></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark">TB</span><span class="brand-name">Theresa Beauty <em>Parlour</em></span></a><p>Luxury hair & beauty<br />in Pretoria Central.</p></div><div class="footer-links"><div><span>Explore</span><a href="#about">About us</a><a href="#services">Services</a><a href="#gallery">Gallery</a></div><div><span>Connect</span><a href="#booking">Book now</a><a href="https://wa.me/27747283159" target="_blank" rel="noopener">WhatsApp</a><a href="#contact">Contact</a></div><div><span>Social</span><a href="#" aria-label="Instagram placeholder">Instagram ↗</a><a href="#" aria-label="Facebook placeholder">Facebook ↗</a></div></div><div class="footer-bottom"><span>© 2026 Theresa Beauty Parlour</span><span>Made with intention in Pretoria</span></div></footer>
+  <a class="floating-whatsapp" href="https://wa.me/27747283159" target="_blank" rel="noopener" aria-label="Chat with Theresa Beauty Parlour on WhatsApp">WA</a>
+  <script src="script.js"></script>
+</body>
+</html>
